@@ -96,3 +96,11 @@ Gemini3 生成的基于手势控制3D粒子圣诞树（原作者）
 * **Code by**: Gemini 3 & AI PM (Author)
 * **Assisted by**: 热心的开发同学
 * **License**: 允许个人学习、二创、分享。**商业使用或公开发布请注明出处。**
+
+---
+
+## ❄️ 蓝白冰晶二创版本（index.html）
+
+本目录中的 `index.html` 基于增强版 `圣诞树新.html` 二次创作，将原金绿红配色改为视频中的蓝白冰晶风格：银白/冰蓝粒子树、青色发光圆环底座、蓝白礼物盒、白色拍立得相框与青色顶星；保留 MediaPipe 手势、雪花、烟花、BGM、自定义祝福与鼠标兜底交互。
+
+原始代码与创意归原作者所有，详见上文声明。`server.py` 与 `.vscode/` 为本地运行配置，使用 `python server.py` 后访问 `http://localhost:5500/index.html`（摄像头需 localhost/HTTPS）。
